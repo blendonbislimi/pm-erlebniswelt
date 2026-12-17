@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PM-Erlebniswelt – Was erfolgreiche Projekte anders machen</title>
+  <meta name="description" content="Fünf erfolgreiche Projekte aus Bau, Verkehr und Onlinehandel und die Projektmanagement-Methoden, die sie ans Ziel gebracht haben.">
+  <meta name="theme-color" content="#0B1F3A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230B1F3A'/%3E%3Cpath d='M4 17.5c2.3-4.6 5-.5 7.8-4.6s4.1-6.9 7.8-8.3' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='17.5' r='1.8' fill='white'/%3E%3Ccircle cx='19.6' cy='4.6' r='1.8' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-seite="startseite">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- Header: wird von app.js aus den Daten in data.js erzeugt -->
+  <header class="site-header" id="site-header"></header>
+  <noscript><p>Für Navigation, Karten und Interaktionen benötigt diese Seite JavaScript.</p></noscript>
+
+  <main id="main">
+
+    <!-- 5.1 Einstiegsbereich -->
+    <section class="home-hero" aria-labelledby="hero-titel">
+      <div class="home-hero__bg" id="hero-bg" aria-hidden="true"></div>
+      <div class="home-hero__overlay" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow">Projektmanagement aus der Praxis</span>
+        <h1 id="hero-titel">Was erfolgreiche Projekte anders machen – und was Ihr Unternehmen davon übernehmen kann.</h1>
+        <p class="lead">Fünf Projekte aus Bau, Verkehr und Onlinehandel – und die Methoden, die sie ans Ziel gebracht haben.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="erfolgsprojekte.html">Projekte entdecken</a>
+          <a class="btn btn--outline-light" href="methodenwelt.html">Methoden ansehen</a>
+        </div>
+        <div class="hero-strip">
+          <a href="erfolgsprojekte.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 20 8.5 6l4 6.5 3-4.5L22 20"/><path d="M9 20v-2.5a3 3 0 0 1 6 0V20"/><path d="M2 20h20"/></svg> 5 Erfolgsprojekte</a>
+          <a href="methodenwelt.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5M8 7.5h8M8 11h6"/></svg> 17 Methoden, Arbeitsweisen und Tools</a>
+          <a href="methodenwelt.html#finder"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg> Methodenfinder in 5 Fragen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.2 Projektkarten als Slider -->
+    <section class="section" aria-labelledby="h-projekte">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Erfolgsprojekte</span>
+            <h2 id="h-projekte">Fünf Projekte, die ihr Ziel erreicht haben</h2>
+            <p>Jede Karte nennt Branche, Zeitraum, Budget, ein zentrales Ergebnis und die Größe der Organisation.</p>
+          </div>
+          <a class="link-arrow" href="erfolgsprojekte.html">Alle Projekte <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="slider" id="projekt-slider" role="region" aria-roledescription="Karussell" aria-label="Projektkarten">
+          <div class="slider__track"></div>
+          <div class="slider__controls">
+            <div class="slider__dots"></div>
+            <div class="slider__arrows">
+              <button class="slider__btn" type="button" data-richtung="-1" aria-label="Vorherige Projekte"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+              <button class="slider__btn" type="button" data-richtung="1" aria-label="Nächste Projekte"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.3 Einstieg Methodenfinder -->
+    <section class="section section--tight" aria-labelledby="h-finder">
+      <div class="container">
+        <div class="teaser-band">
+          <div class="teaser-band__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div>
+          <div>
+            <h2 id="h-finder">Welche Methode passt zu uns?</h2>
+            <p>Fünf kurze Fragen zu Ihrem Vorhaben. Der Methodenfinder schlägt ein Vorgehen, passende Methoden und ein Referenzprojekt vor.</p>
+          </div>
+          <a class="btn btn--light" href="methodenwelt.html#finder">Methodenfinder starten</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.4 Methodenkacheln nach Projektphase -->
+    <section class="section section--grey" aria-labelledby="h-phasen">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Methodenwelt</span>
+            <h2 id="h-phasen">Methoden nach Projektphase</h2>
+            <p>17 Methoden, Arbeitsweisen und Tools aus den fünf Projekten, geordnet nach Projektphase. Ein Klick öffnet die Methodenwelt mit dem passenden Filter.</p>
+          </div>
+          <a class="link-arrow" href="methodenwelt.html">Zur Methodenwelt <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid--4" id="phasen-kacheln"></div>
+      </div>
+    </section>
+
+    <!-- 5.5 Erfahrungsaustausch -->
+    <section class="section" aria-labelledby="h-austausch">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Erfahrungsaustausch</span>
+            <h2 id="h-austausch">Von anderen lernen</h2>
+            <p>Zu jeder Methode gibt es eine Leitfrage. Mit ihr fragen Sie im Gespräch mit anderen Unternehmen gezielt nach.</p>
+          </div>
+        </div>
+        <div class="grid grid--3" id="leitfragen-start"></div>
+        <div class="mt-32"><a class="btn btn--primary" href="erfahrungsaustausch.html">Zum Erfahrungsaustausch</a></div>
+      </div>
+    </section>
+
+    <!-- 5.6 Kurzvorstellung Über uns -->
+    <section class="section section--grey section--tight" aria-labelledby="h-ueber">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Über uns</span>
+          <h2 id="h-ueber">Ein Studienprojekt der Hochschule Offenburg</h2>
+        </div>
+        <div>
+          <p>Hinter der PM-Erlebniswelt steht eine Projektgruppe im Master Wirtschaftsinformatik der Hochschule Offenburg. Wir haben fünf erfolgreiche Projekte untersucht und zeigen, welche Methoden dort funktioniert haben, damit Unternehmen sie auf eigene Vorhaben übertragen können.</p>
+          <a class="link-arrow" href="ueber-uns.html">Mehr über uns <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: wird von app.js erzeugt -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Reihenfolge wichtig: erst die Inhalte, dann die Logik -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

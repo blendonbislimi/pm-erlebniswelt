@@ -1,0 +1,12 @@
+Optional: lokale Videodateien
+=============================
+
+Die Videos sind über YouTube eingebunden (data.js, Feld videoUrl). Dieser Ordner
+ist nur nötig, falls Sie später eine Videodatei haben.
+
+So geht's:
+1. Datei hier ablegen, z. B. video/gotthard-durchschlag.mp4
+2. In data.js beim Projekt eintragen:  lokaleDatei: "video/gotthard-durchschlag.mp4"
+
+Dann spielt die Seite die Datei mit <video controls> ab, auch ohne Internet.
+Fehlt die Datei, fällt die Kachel automatisch auf das YouTube-Video zurück.

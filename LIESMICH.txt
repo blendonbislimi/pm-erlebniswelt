@@ -1,0 +1,59 @@
+PM-Erlebniswelt – kurze Anleitung
+=================================
+
+Öffnen
+------
+index.html doppelklicken. Kein Server, keine Installation, keine externen
+Bibliotheken. Getestet in Chrome (Desktop 1366 px und Smartphone 390 px).
+
+Aufbau
+------
+index.html                  Startseite
+methodenwelt.html           17 Methoden mit Filter, Suche und Methodenfinder (#finder)
+erfolgsprojekte.html        Projektübersicht und Vergleichstabelle (#vergleich)
+projekt-london-2012.html    Projektseiten (gleicher Aufbau, Inhalte aus data.js)
+projekt-otto.html
+projekt-kehl.html
+projekt-gotthard.html
+projekt-obi.html
+erfahrungsaustausch.html    Leitfragen und Kontaktformular (sendet und speichert nichts)
+ueber-uns.html              Über uns, Impressum und Datenschutz (Platzhalter zum Ausfüllen)
+style.css                   Gestaltung
+app.js                      Darstellung und Interaktionen
+data.js                     ALLE Inhalte: Projekte, Methoden, Phasen, Einstellungen
+img/                        Bilder (siehe img/BILDER-LISTE.txt)
+video/                      optionale lokale Videos (siehe video/LIESMICH.txt)
+
+Inhalte ändern
+--------------
+Nur data.js bearbeiten (Texteditor, z. B. VS Code). Oben in der Datei steht,
+welches Feld wo erscheint. Quellenverweise im Text schreiben Sie als [1], [2] …;
+sie werden auf der Projektseite zu Links auf die Quellenliste.
+Nach dem Speichern die Seite im Browser neu laden.
+
+Videos
+------
+London, Kehl und Gotthard haben ein eingebettetes YouTube-Video (data.js, Feld video).
+- Über einen Webserver (später online oder lokal) spielt das Video direkt in der Seite.
+  Lokal testen: im Ordner  python -m http.server 8000  ausführen und
+  http://localhost:8000 öffnen, oder in VS Code „Live Server“ nutzen.
+- Per Doppelklick (file://) verweigert YouTube die Einbettung. Dann öffnet ein Klick
+  auf das Video es in einem neuen Tab. Wer es trotzdem eingebettet versuchen will:
+  in data.js  videosLokalEinbetten: true  setzen.
+- Das Video wird erst nach dem Klick geladen (youtube-nocookie.com), vorher gehen
+  keine Daten an YouTube.
+- Otto und OBI haben kein Video (video: null), der Abschnitt ist dort ausgeblendet.
+  Zum Ergänzen das video-Objekt eines anderen Projekts als Vorlage nehmen.
+
+Bilder
+------
+Fehlende Fotos erscheinen als Platzhalter mit Motiv und Dateinamen.
+Welche Dateien fehlen und wo man sie findet: img/BILDER-LISTE.txt
+
+Vor der Veröffentlichung
+------------------------
+- Fotos einfügen und Bildnachweise in data.js eintragen.
+- Impressum und Datenschutz auf ueber-uns.html ausfüllen
+  (eingebettete YouTube-Videos im Datenschutztext erwähnen).
+- Das Kontaktformular verschickt nichts. Für echten Versand braucht es einen
+  Formulardienst oder Server.

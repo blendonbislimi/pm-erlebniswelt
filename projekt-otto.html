@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Otto.de Responsive Design – Erfolgsprojekt | PM-Erlebniswelt</title>
+  <meta name="description" content="Otto.de Responsive Design: hybrides Projektmanagement mit fixem Termin und Budget, variablem Umfang und 13 agilen Teams.">
+  <meta name="theme-color" content="#0B1F3A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230B1F3A'/%3E%3Cpath d='M4 17.5c2.3-4.6 5-.5 7.8-4.6s4.1-6.9 7.8-8.3' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='17.5' r='1.8' fill='white'/%3E%3Ccircle cx='19.6' cy='4.6' r='1.8' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-seite="projekt" data-projekt="otto">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- Header: wird von app.js aus den Daten in data.js erzeugt -->
+  <header class="site-header" id="site-header"></header>
+  <noscript><p>Für Navigation, Karten und Interaktionen benötigt diese Seite JavaScript.</p></noscript>
+
+  <main id="main">
+
+    <!-- 0. Einstiegsbereich -->
+    <section class="page-hero">
+      <div class="container" id="p-hero"></div>
+    </section>
+
+    <!-- 1. Ausgangslage -->
+    <section class="section" id="ausgangslage" aria-labelledby="h-ausgangslage">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Ausgangslage</span><h2 id="h-ausgangslage">Warum das Projekt nötig war</h2></div></div>
+        <div id="p-ausgangslage"></div>
+      </div>
+    </section>
+
+    <!-- 2. Ziele -->
+    <section class="section section--grey" id="ziele" aria-labelledby="h-ziele">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Ziele</span>
+          <h2 id="h-ziele">Was erreicht werden sollte</h2>
+          <p class="muted">Die Ziele nach Zieldimensionen, wie sie die Fallstudie nennt.</p>
+        </div>
+        <div id="p-ziele"></div>
+      </div>
+    </section>
+
+    <!-- 3. Bild -->
+    <section class="section section--tight" id="bild" aria-label="Projektfoto">
+      <div class="container" id="p-bild"></div>
+    </section>
+
+    <!-- 4. Steckbrief mit Kennzahlen -->
+    <section class="section section--grey" id="steckbrief" aria-labelledby="h-steckbrief">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Steckbrief</span><h2 id="h-steckbrief">Das Projekt in Zahlen</h2></div></div>
+        <div id="p-steckbrief"></div>
+      </div>
+    </section>
+
+    <!-- 7.2 Otto: interaktives magisches Dreieck -->
+    <section class="section" id="dreieck-abschnitt" aria-labelledby="h-dreieck">
+      <div class="container">
+        <div class="interactive" id="dreieck">
+          <div class="interactive__head">
+            <div>
+              <span class="eyebrow">Interaktiv</span>
+              <h3 id="h-dreieck">Das umgedrehte magische Dreieck</h3>
+              <p>Welche Ecke ist fest, welche darf sich bewegen? Wechseln Sie zwischen klassischem Vorgehen und dem Vorgehen von OTTO.</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Vorgehen wählen">
+              <button type="button" data-modus="klassisch" aria-pressed="true">Klassisch</button>
+              <button type="button" data-modus="otto" aria-pressed="false">Otto Responsive</button>
+            </div>
+          </div>
+          <div class="triangle-wrap">
+            <div class="tri">
+              <svg viewBox="0 0 520 470" role="img" aria-label="Magisches Dreieck mit den Ecken Umfang, Zeit und Budget; feste Ecken mit Schloss, variable mit Schieberegler">
+                <polygon class="tri-shape" points="260,78 72,396 448,396"/>
+                <text class="center-lbl" x="260" y="300" text-anchor="middle">Klassisch</text>
+                <g class="corner corner--umfang" transform="translate(260 78)">
+                  <circle class="pulse" r="36"/><circle r="36"/>
+                  <g transform="translate(-18 -18) scale(1.5)"><g class="ic ic-lock" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></g>
+                  <g transform="translate(-18 -18) scale(1.5)"><g class="ic ic-slider" fill="none" stroke="#1F5FBF" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></g></g>
+                  <text class="lbl" y="-50" text-anchor="middle">Umfang</text>
+                  <text class="state" data-ecke="umfang" y="62" text-anchor="middle">fix</text>
+                </g>
+                <g class="corner corner--zeit" transform="translate(72 396)">
+                  <circle class="pulse" r="36"/><circle r="36"/>
+                  <g transform="translate(-18 -18) scale(1.5)"><g class="ic ic-lock" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></g>
+                  <g transform="translate(-18 -18) scale(1.5)"><g class="ic ic-slider" fill="none" stroke="#1F5FBF" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></g></g>
+                  <text class="lbl" y="62" text-anchor="middle">Zeit</text>
+                  <text class="state" data-ecke="zeit" y="-48" text-anchor="middle">variabel</text>
+                </g>
+                <g class="corner corner--budget" transform="translate(448 396)">
+                  <circle class="pulse" r="36"/><circle r="36"/>
+                  <g transform="translate(-18 -18) scale(1.5)"><g class="ic ic-lock" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></g>
+                  <g transform="translate(-18 -18) scale(1.5)"><g class="ic ic-slider" fill="none" stroke="#1F5FBF" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></g></g>
+                  <text class="lbl" y="62" text-anchor="middle">Budget</text>
+                  <text class="state" data-ecke="budget" y="-48" text-anchor="middle">variabel</text>
+                </g>
+              </svg>
+            </div>
+            <div class="tri-text">
+              <div class="mode-text" id="dreieck-text" aria-live="polite"></div>
+              <p><strong>Hybride Steuerung:</strong> Das Management bekam klassische Planungssicherheit mit Termin, Budget und Meilensteinen; die Teams behielten die agile Freiheit, was in welcher Reihenfolge gebaut wird. Laut Programm-Managerin Sterzik erhöhten die agilen Methoden sogar die Planungssicherheit.</p>
+              <p><strong>Triade statt Scrum-Duo:</strong> Statt Product Owner und Scrum Master hatte jedes Team drei Köpfe – Project Lead, Technical Designer und Business Designer –, weil die fachliche Breite für eine Person kaum zu schaffen war.</p>
+              <p><strong>Ausgezeichnet:</strong> Am 18.10.2016 erhielt das Projekt beim Deutschen Project Excellence Award der GPM eine Auszeichnung für „die intelligente Gestaltung hybrider Projektmanagementmethoden“.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7.2 Otto: Vorher-Nachher-Schieber als selbst gezeichnete Illustration -->
+    <section class="section section--grey" id="vorher-nachher" aria-labelledby="h-vn">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Interaktiv</span>
+            <h2 id="h-vn">Von zwei Plattformen zu einem Shop</h2>
+            <p>Ziehen Sie den Trenner: links die Lage bis Anfang 2015, rechts der responsive Shop seit April 2015.</p>
+          </div>
+        </div>
+        <div class="ba" data-ba>
+          <div class="ba__layer ba__after">
+            <svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Nachher: ein responsiver Shop auf Laptop, Tablet und Smartphone">
+              <rect width="960" height="540" fill="#EAF2FD"/>
+              <rect x="60" y="110" width="400" height="250" rx="10" fill="#0B1F3A"/><rect x="70" y="120" width="380" height="230" fill="#fff"/>
+<rect x="70" y="120" width="380" height="20.7" fill="#0B1F3A"/>
+<rect x="76" y="126.21" width="83.6" height="8.28" rx="2" fill="#fff" opacity=".85"/>
+<circle cx="431.37" cy="130.35" r="7.452" fill="#F2A900"/>
+<text x="431.37" y="133.869" text-anchor="middle" font-size="9.936" font-weight="800" fill="#0B1F3A" font-family="system-ui,sans-serif">2</text>
+<rect x="76" y="146.7" width="368" height="59.8" rx="3" fill="#1F5FBF" opacity=".9"/>
+<rect x="84" y="167.63" width="165.6" height="6" rx="3" fill="#fff" opacity=".9"/>
+<rect x="84" y="182.58" width="110.4" height="5" rx="2.5" fill="#fff" opacity=".6"/>
+<rect x="76" y="214.5" width="87.5" height="61.75" rx="2" fill="#EEF3FA"/>
+<rect x="80" y="218.5" width="79.5" height="33.9625" rx="2" fill="#C9DAF2"/>
+<rect x="80" y="257.462" width="55.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="169.5" y="214.5" width="87.5" height="61.75" rx="2" fill="#EEF3FA"/>
+<rect x="173.5" y="218.5" width="79.5" height="33.9625" rx="2" fill="#C9DAF2"/>
+<rect x="173.5" y="257.462" width="55.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="263" y="214.5" width="87.5" height="61.75" rx="2" fill="#EEF3FA"/>
+<rect x="267" y="218.5" width="79.5" height="33.9625" rx="2" fill="#C9DAF2"/>
+<rect x="267" y="257.462" width="55.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="356.5" y="214.5" width="87.5" height="61.75" rx="2" fill="#EEF3FA"/>
+<rect x="360.5" y="218.5" width="79.5" height="33.9625" rx="2" fill="#C9DAF2"/>
+<rect x="360.5" y="257.462" width="55.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="76" y="282.25" width="87.5" height="61.75" rx="2" fill="#EEF3FA"/>
+<rect x="80" y="286.25" width="79.5" height="33.9625" rx="2" fill="#C9DAF2"/>
+<rect x="80" y="325.212" width="55.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="169.5" y="282.25" width="87.5" height="61.75" rx="2" fill="#EEF3FA"/>
+<rect x="173.5" y="286.25" width="79.5" height="33.9625" rx="2" fill="#C9DAF2"/>
+<rect x="173.5" y="325.212" width="55.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="263" y="282.25" width="87.5" height="61.75" rx="2" fill="#EEF3FA"/>
+<rect x="267" y="286.25" width="79.5" height="33.9625" rx="2" fill="#C9DAF2"/>
+<rect x="267" y="325.212" width="55.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="356.5" y="282.25" width="87.5" height="61.75" rx="2" fill="#EEF3FA"/>
+<rect x="360.5" y="286.25" width="79.5" height="33.9625" rx="2" fill="#C9DAF2"/>
+<rect x="360.5" y="325.212" width="55.65" height="4" rx="2" fill="#9AA7BA"/><path d="M30 360H490l-22 16H52z" fill="#1B3A63"/><rect x="520" y="96" width="210" height="288" rx="14" fill="#0B1F3A"/><rect x="530" y="110" width="190" height="260" fill="#fff"/>
+<rect x="530" y="110" width="190" height="23.4" fill="#0B1F3A"/>
+<rect x="536" y="117.02" width="41.8" height="9.36" rx="2" fill="#fff" opacity=".85"/>
+<circle cx="698.94" cy="121.7" r="8.424" fill="#F2A900"/>
+<text x="698.94" y="125.678" text-anchor="middle" font-size="11.232" font-weight="800" fill="#0B1F3A" font-family="system-ui,sans-serif">2</text>
+<rect x="536" y="139.4" width="178" height="67.6" rx="3" fill="#1F5FBF" opacity=".9"/>
+<rect x="544" y="163.06" width="80.1" height="6" rx="3" fill="#fff" opacity=".9"/>
+<rect x="544" y="179.96" width="53.4" height="5" rx="2.5" fill="#fff" opacity=".6"/>
+<rect x="536" y="215" width="86" height="71.5" rx="2" fill="#EEF3FA"/>
+<rect x="540" y="219" width="78" height="39.325" rx="2" fill="#C9DAF2"/>
+<rect x="540" y="263.325" width="54.6" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="628" y="215" width="86" height="71.5" rx="2" fill="#EEF3FA"/>
+<rect x="632" y="219" width="78" height="39.325" rx="2" fill="#C9DAF2"/>
+<rect x="632" y="263.325" width="54.6" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="536" y="292.5" width="86" height="71.5" rx="2" fill="#EEF3FA"/>
+<rect x="540" y="296.5" width="78" height="39.325" rx="2" fill="#C9DAF2"/>
+<rect x="540" y="340.825" width="54.6" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="628" y="292.5" width="86" height="71.5" rx="2" fill="#EEF3FA"/>
+<rect x="632" y="296.5" width="78" height="39.325" rx="2" fill="#C9DAF2"/>
+<rect x="632" y="340.825" width="54.6" height="4" rx="2" fill="#9AA7BA"/><rect x="773" y="134" width="134" height="250" rx="14" fill="#0B1F3A"/><rect x="780" y="150" width="120" height="220" fill="#fff"/>
+<rect x="780" y="150" width="120" height="19.8" fill="#0B1F3A"/>
+<rect x="786" y="155.94" width="26.4" height="7.92" rx="2" fill="#fff" opacity=".85"/>
+<circle cx="882.18" cy="159.9" r="7.128" fill="#F2A900"/>
+<text x="882.18" y="163.266" text-anchor="middle" font-size="9.504" font-weight="800" fill="#0B1F3A" font-family="system-ui,sans-serif">2</text>
+<rect x="786" y="175.8" width="108" height="57.2" rx="3" fill="#1F5FBF" opacity=".9"/>
+<rect x="794" y="195.82" width="48.6" height="6" rx="3" fill="#fff" opacity=".9"/>
+<rect x="794" y="210.12" width="32.4" height="5" rx="2.5" fill="#fff" opacity=".6"/>
+<rect x="786" y="241" width="108" height="58.5" rx="2" fill="#EEF3FA"/>
+<rect x="790" y="245" width="100" height="32.175" rx="2" fill="#C9DAF2"/>
+<rect x="790" y="282.175" width="70" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="786" y="305.5" width="108" height="58.5" rx="2" fill="#EEF3FA"/>
+<rect x="790" y="309.5" width="100" height="32.175" rx="2" fill="#C9DAF2"/>
+<rect x="790" y="346.675" width="70" height="4" rx="2" fill="#9AA7BA"/>
+              <g fill="none" stroke="#1F5FBF" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8">
+                <path d="M450 405c60 22 120 22 180 0M720 405c25 12 50 12 75 0"/>
+              </g>
+              <text x="560" y="440" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#174A96">Warenkorb, Merkzettel und Konto überall gleich</text>
+              <g font-family="system-ui,sans-serif"><rect x="300" y="462" width="380" height="64" rx="10" fill="#fff" stroke="#1F5FBF" stroke-width="2"/><text x="316" y="490" font-size="18" font-weight="800" fill="#0B1F3A">&lt;/&gt; Eine Codebasis</text><text x="316" y="512" font-size="15" fill="#4A5566">alle Teams entwickeln „mobile first“</text></g>
+            </svg>
+          </div>
+          <div class="ba__layer ba__before">
+            <svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Vorher: zwei getrennte Plattformen für Desktop und Mobil">
+              <rect width="960" height="540" fill="#EEF1F5"/>
+              <rect x="70" y="100" width="440" height="270" rx="10" fill="#0B1F3A"/><rect x="80" y="110" width="420" height="250" fill="#fff"/>
+<rect x="80" y="110" width="420" height="22.5" fill="#0B1F3A"/>
+<rect x="86" y="116.75" width="92.4" height="9" rx="2" fill="#fff" opacity=".85"/>
+<circle cx="479.75" cy="121.25" r="8.1" fill="#F2A900"/>
+<text x="479.75" y="125.075" text-anchor="middle" font-size="10.8" font-weight="800" fill="#0B1F3A" font-family="system-ui,sans-serif">2</text>
+<rect x="86" y="138.5" width="408" height="65" rx="3" fill="#1F5FBF" opacity=".9"/>
+<rect x="94" y="161.25" width="183.6" height="6" rx="3" fill="#fff" opacity=".9"/>
+<rect x="94" y="177.5" width="122.4" height="5" rx="2.5" fill="#fff" opacity=".6"/>
+<rect x="86" y="211.5" width="97.5" height="68.25" rx="2" fill="#EEF3FA"/>
+<rect x="90" y="215.5" width="89.5" height="37.5375" rx="2" fill="#C9DAF2"/>
+<rect x="90" y="258.038" width="62.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="189.5" y="211.5" width="97.5" height="68.25" rx="2" fill="#EEF3FA"/>
+<rect x="193.5" y="215.5" width="89.5" height="37.5375" rx="2" fill="#C9DAF2"/>
+<rect x="193.5" y="258.038" width="62.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="293" y="211.5" width="97.5" height="68.25" rx="2" fill="#EEF3FA"/>
+<rect x="297" y="215.5" width="89.5" height="37.5375" rx="2" fill="#C9DAF2"/>
+<rect x="297" y="258.038" width="62.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="396.5" y="211.5" width="97.5" height="68.25" rx="2" fill="#EEF3FA"/>
+<rect x="400.5" y="215.5" width="89.5" height="37.5375" rx="2" fill="#C9DAF2"/>
+<rect x="400.5" y="258.038" width="62.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="86" y="285.75" width="97.5" height="68.25" rx="2" fill="#EEF3FA"/>
+<rect x="90" y="289.75" width="89.5" height="37.5375" rx="2" fill="#C9DAF2"/>
+<rect x="90" y="332.288" width="62.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="189.5" y="285.75" width="97.5" height="68.25" rx="2" fill="#EEF3FA"/>
+<rect x="193.5" y="289.75" width="89.5" height="37.5375" rx="2" fill="#C9DAF2"/>
+<rect x="193.5" y="332.288" width="62.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="293" y="285.75" width="97.5" height="68.25" rx="2" fill="#EEF3FA"/>
+<rect x="297" y="289.75" width="89.5" height="37.5375" rx="2" fill="#C9DAF2"/>
+<rect x="297" y="332.288" width="62.65" height="4" rx="2" fill="#9AA7BA"/>
+<rect x="396.5" y="285.75" width="97.5" height="68.25" rx="2" fill="#EEF3FA"/>
+<rect x="400.5" y="289.75" width="89.5" height="37.5375" rx="2" fill="#C9DAF2"/>
+<rect x="400.5" y="332.288" width="62.65" height="4" rx="2" fill="#9AA7BA"/><path d="M40 370H540l-22 16H62z" fill="#1B3A63"/>
+              <text x="290" y="415" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#0B1F3A">Desktop-Shop (seit 2013 auf LHOTSE)</text>
+              <rect x="713" y="104" width="144" height="270" rx="14" fill="#0B1F3A"/><rect x="720" y="120" width="130" height="240" fill="#fff"/>
+<rect x="720" y="120" width="130" height="21.6" fill="#8C96A6"/>
+<rect x="726" y="126.48" width="28.6" height="8.64" rx="2" fill="#fff" opacity=".85"/>
+<circle cx="830.56" cy="130.8" r="7.776" fill="#F2A900"/>
+<text x="830.56" y="134.472" text-anchor="middle" font-size="10.368" font-weight="800" fill="#0B1F3A" font-family="system-ui,sans-serif">0</text>
+<rect x="726" y="149.6" width="118" height="33.68" fill="#E9EDF2"/>
+<rect x="732" y="155.6" width="63.6" height="5" fill="#B9C3D0"/>
+<rect x="726" y="189.28" width="118" height="33.68" fill="#E9EDF2"/>
+<rect x="732" y="195.28" width="63.6" height="5" fill="#B9C3D0"/>
+<rect x="726" y="228.96" width="118" height="33.68" fill="#E9EDF2"/>
+<rect x="732" y="234.96" width="63.6" height="5" fill="#B9C3D0"/>
+<rect x="726" y="268.64" width="118" height="33.68" fill="#E9EDF2"/>
+<rect x="732" y="274.64" width="63.6" height="5" fill="#B9C3D0"/>
+<rect x="726" y="308.32" width="118" height="33.68" fill="#E9EDF2"/>
+<rect x="732" y="314.32" width="63.6" height="5" fill="#B9C3D0"/>
+              <text x="785" y="415" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#0B1F3A">Mobile-Variante (seit 2000)</text>
+              <g transform="translate(610 240)" stroke="#B3261E" stroke-width="4" fill="none" stroke-linecap="round">
+                <path d="M-40 0h22M18 0h22"/><path d="M-12-14 12 14M12-14-12 14"/>
+              </g>
+              <text x="610" y="292" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#B3261E">Warenkorb nicht synchron</text>
+              <g font-family="system-ui,sans-serif"><rect x="90" y="448" width="360" height="64" rx="10" fill="#fff" stroke="#9AA7BA" stroke-width="2"/><text x="106" y="476" font-size="18" font-weight="800" fill="#0B1F3A">&lt;/&gt; Codebasis Desktop</text><text x="106" y="498" font-size="15" fill="#4A5566">13 Teams</text></g><g font-family="system-ui,sans-serif"><rect x="560" y="448" width="320" height="64" rx="10" fill="#fff" stroke="#9AA7BA" stroke-width="2"/><text x="576" y="476" font-size="18" font-weight="800" fill="#0B1F3A">&lt;/&gt; Codebasis Mobile</text><text x="576" y="498" font-size="15" fill="#4A5566">1 Team</text></g>
+            </svg>
+          </div>
+          <span class="ba__label ba__label--before">Vorher: Desktop + Mobil getrennt</span>
+          <span class="ba__label ba__label--after">Nachher: ein responsiver Shop</span>
+          <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Trenner verschieben: links vorher, rechts nachher">
+          <div class="ba__handle"><span class="ba__knob"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 7 4 11l4 4M16 9l4 4-4 4M4 11h11M20 13H9"/></svg></span></div>
+        </div>
+        <p class="ba-caption">Eigene Illustration der Projektgruppe nach den Angaben der Fallstudie, kein Screenshot.</p>
+      </div>
+    </section>
+
+    <!-- Video-Kachel (wird ausgeblendet, wenn in data.js kein Video eingetragen ist) -->
+    <section class="section section--grey" id="video" aria-labelledby="h-video">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Video</span><h2 id="h-video">Video</h2></div></div>
+        <div id="p-video"></div>
+        <!-- Für dieses Projekt ist kein Video vorgesehen (video: null in data.js). -->
+      </div>
+    </section>
+
+    <!-- 5. Interaktiver Zeitstrahl -->
+    <section class="section" id="zeitstrahl" aria-labelledby="h-zeitstrahl">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Zeitstrahl</span>
+            <h2 id="h-zeitstrahl">Vom Vorprojekt bis zur Auszeichnung</h2>
+            <p>Punkt anklicken oder mit der Maus überfahren: Datum und Beschreibung erscheinen darunter. Mit den Pfeilen gehen Sie Meilenstein für Meilenstein durch.</p>
+          </div>
+        </div>
+        <div id="p-zeitstrahl"></div>
+      </div>
+    </section>
+
+    <!-- 6. Eingesetzte Methoden -->
+    <section class="section section--grey" id="methoden" aria-labelledby="h-methoden">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Eingesetzte Methoden</span><h2 id="h-methoden">Was im Projekt eingesetzt wurde</h2><p id="p-methoden-anzahl"></p></div>
+          <a class="link-arrow" href="methodenwelt.html">Zur Methodenwelt <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid--3" id="p-methoden"></div>
+      </div>
+    </section>
+
+    <!-- 7. Soll-Ist-Vergleich -->
+    <section class="section" id="soll-ist" aria-labelledby="h-sollist">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Soll-Ist-Vergleich</span><h2 id="h-sollist">Was geplant war – und was erreicht wurde</h2></div></div>
+        <div id="p-sollist"></div>
+      </div>
+    </section>
+
+    <!-- 8. Erfolgsfaktoren -->
+    <section class="section section--grey" id="erfolgsfaktoren" aria-labelledby="h-erfolg">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Erfolgsfaktoren</span><h2 id="h-erfolg">Warum es funktioniert hat</h2></div></div>
+        <div id="p-erfolgsfaktoren"></div>
+      </div>
+    </section>
+
+    <!-- 9. Was Unternehmen daraus lernen -->
+    <section class="section" id="lernen" aria-labelledby="h-lernen">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Übertragbar</span><h2 id="h-lernen">Was Unternehmen daraus lernen</h2></div></div>
+        <div id="p-lernen"></div>
+      </div>
+    </section>
+
+    <!-- 10. Quellen -->
+    <section class="section section--grey" id="quellen" aria-labelledby="h-quellen">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Quellen</span><h2 id="h-quellen">Quellenverzeichnis</h2></div></div>
+        <div id="p-quellen"></div>
+      </div>
+    </section>
+
+    <!-- Weitere Projekte -->
+    <section class="section" id="weitere" aria-labelledby="h-weitere">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Weitere Projekte</span><h2 id="h-weitere">Mehr Erfolgsprojekte</h2></div>
+          <a class="link-arrow" href="erfolgsprojekte.html#vergleich">Zum Projektvergleich <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid--2" id="p-weitere"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: wird von app.js erzeugt -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Reihenfolge wichtig: erst die Inhalte, dann die Logik -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

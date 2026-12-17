@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Über uns | PM-Erlebniswelt</title>
+  <meta name="description" content="Projektgruppe im Master Wirtschaftsinformatik der Hochschule Offenburg: Ziel der Website und Vorgehen.">
+  <meta name="theme-color" content="#0B1F3A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230B1F3A'/%3E%3Cpath d='M4 17.5c2.3-4.6 5-.5 7.8-4.6s4.1-6.9 7.8-8.3' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='17.5' r='1.8' fill='white'/%3E%3Ccircle cx='19.6' cy='4.6' r='1.8' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-seite="ueber-uns">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- Header: wird von app.js aus den Daten in data.js erzeugt -->
+  <header class="site-header" id="site-header"></header>
+  <noscript><p>Für Navigation, Karten und Interaktionen benötigt diese Seite JavaScript.</p></noscript>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Über uns</span>
+        <h1>Eine Projektgruppe der Hochschule Offenburg</h1>
+        <p class="lead">Die PM-Erlebniswelt ist ein Studienprojekt im Fach Projektmanagement des Masterstudiengangs Wirtschaftsinformatik.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-wer">
+      <div class="container split">
+        <div class="prose">
+          <h2 id="h-wer">Wer wir sind und was wir wollen</h2>
+          <p>Wir sind eine Projektgruppe im Master Wirtschaftsinformatik an der Hochschule Offenburg. Im Fach Projektmanagement haben wir untersucht, was erfolgreiche Projekte anders machen.</p>
+          <p>Die Website richtet sich an Unternehmen, die ab und zu Projekte durchführen und Partner für den Erfahrungsaustausch suchen. Sie zeigt Projektmanagement an echten Projekten: mit Zahlen, Zeitstrahl, eingesetzten Methoden und offen benannten Schwächen. Besucher sollen nachlesen können, was funktioniert hat, und es auf ihre eigenen Projekte übertragen.</p>
+          <p><a class="link-arrow" href="erfahrungsaustausch.html">Zum Erfahrungsaustausch <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+        </div>
+        <div>
+          <h2>So sind wir vorgegangen</h2>
+          <ol class="num-list">
+            <li class="num-card"><p><strong>Fallstudien recherchiert.</strong> Fünf erfolgreiche Projekte aus Bau, Verkehr und Onlinehandel, ausgewertet anhand öffentlich zugänglicher Quellen von Behörden, Unternehmen und Fachpresse.</p></li>
+            <li class="num-card"><p><strong>Methoden verglichen.</strong> Aus den Fallstudien haben wir Methoden, Arbeitsweisen und Tools herausgearbeitet und in einer Übersicht verglichen: Einsatz im Projekt, Vor- und Nachteile, Eignung für kleine und mittlere Unternehmen.</p></li>
+            <li class="num-card"><p><strong>Website gebaut.</strong> Alle Inhalte stehen zentral in einer Datei. Daraus entstehen Karten, Filter, Suche und Querverweise zwischen Projekten und Methoden.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--grey" id="impressum" aria-labelledby="h-impressum">
+      <div class="container prose">
+        <h2 id="h-impressum">Impressum</h2>
+        <p>Platzhalter – die Angaben folgen. Studienprojekt im Master Wirtschaftsinformatik der Hochschule Offenburg.</p>
+      </div>
+    </section>
+
+    <section class="section" id="datenschutz" aria-labelledby="h-datenschutz">
+      <div class="container prose">
+        <h2 id="h-datenschutz">Datenschutz</h2>
+        <p>Platzhalter – der vollständige Text folgt. Diese Website speichert keine Daten und setzt keine Cookies. Das Kontaktformular zeigt nur eine Bestätigung und verschickt nichts.</p>
+        <p>Videos von YouTube werden erst nach einem Klick geladen. Ab dann gelten die Datenschutzbestimmungen von YouTube (Google).</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: wird von app.js erzeugt -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Reihenfolge wichtig: erst die Inhalte, dann die Logik -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

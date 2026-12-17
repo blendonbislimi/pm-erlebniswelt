@@ -1,0 +1,38 @@
+Benötigte Bilddateien (Ordner img/)
+===================================
+
+Fehlt eine Datei, zeigt die Website automatisch einen blauen Platzhalter mit
+Motivbeschreibung und Dateinamen. Sobald die Datei mit genau diesem Namen im
+Ordner liegt, erscheint das Foto.
+
+Datei                     Motiv                                                    Wo es erscheint
+------------------------  -------------------------------------------------------  ------------------------------------------
+img/london-stadion.jpg    Olympiastadion London 2012, Außen- oder Luftaufnahme     Projektkarten, Projektseite London, Startseite
+img/london-vorher.jpg     Gelände in Stratford vor dem Bau (ca. 2007)              Vorher-Nachher-Schieber London
+img/london-nachher.jpg    Olympiapark nach Fertigstellung, ähnlicher Blickwinkel   Vorher-Nachher-Schieber London, Startseite
+img/kehl-bruecke.jpg      Tram auf der Beatus-Rhenanus-Brücke über den Rhein       Projektkarten, Projektseite Kehl, Startseite
+img/gotthard-portal.jpg   Nordportal Erstfeld oder Tunnelbohrmaschine im Gotthard  Projektkarten, Projektseite Gotthard, Startseite
+img/hero.jpg (optional)   großes Einstiegsbild                                      Startseite (ersetzt dann die Collage)
+
+Bereits enthalten (selbst gezeichnet, ohne Markenlogos):
+img/otto.svg              derselbe Shop auf Laptop, Tablet und Smartphone
+img/obi.svg               Onlineshop, App, Markt und Marktplatz auf einer Plattform, Click & Collect
+
+Format
+- JPG im Querformat, mindestens 1600 px breit (ideal 16:9), möglichst unter 500 KB.
+- Vorher/Nachher London: gleicher Blickwinkel, damit der Schieber wirkt.
+
+Wo suchen
+- London: Fotoarchiv der Olympic Delivery Authority auf Flickr (flickr.com/photos/london2012oda),
+  angekündigt in der GOV.UK-Meldung „New photo gallery marks London 2012 construction“. Laut Meldung
+  zur nicht-kommerziellen Nutzung freigegeben; enthält Luftaufnahmen von 2007 bis 2014 (gut für vorher/nachher).
+- Kehl und Gotthard: Wikimedia Commons (Suche z. B. „Beatus-Rhenanus-Brücke“, „Gotthard-Basistunnel Nordportal“).
+  Lizenz je Bild prüfen (z. B. CC BY-SA) und vollständig angeben.
+- Gotthard: auch das Alptransit-Portal des Schweizerischen Bundesarchivs (alptransit-portal.ch);
+  Nutzungsbedingungen dort prüfen.
+
+Bildnachweis eintragen
+In data.js beim jeweiligen Projekt unter bild.nachweis:
+  nachweis: { urheber: "Name", lizenz: "CC BY-SA 4.0", quelle: "Wikimedia Commons", quelleUrl: "https://…" }
+Für London vorher/nachher unter vorherNachher.vorher.nachweis und vorherNachher.nachher.nachweis.
+Solange die Felder leer sind, steht unter dem Bild „Bildnachweis wird ergänzt.“

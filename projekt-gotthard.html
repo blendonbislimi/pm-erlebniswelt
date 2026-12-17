@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gotthard-Basistunnel – Erfolgsprojekt | PM-Erlebniswelt</title>
+  <meta name="description" content="Gotthard-Basistunnel: klassisches Vorgehen Phase für Phase, Risiken in Geld bewertet, Tausende Testfahrten – mit Zeitstrahl, Methoden und Soll-Ist-Vergleich.">
+  <meta name="theme-color" content="#0B1F3A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230B1F3A'/%3E%3Cpath d='M4 17.5c2.3-4.6 5-.5 7.8-4.6s4.1-6.9 7.8-8.3' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='17.5' r='1.8' fill='white'/%3E%3Ccircle cx='19.6' cy='4.6' r='1.8' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-seite="projekt" data-projekt="gotthard">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- Header: wird von app.js aus den Daten in data.js erzeugt -->
+  <header class="site-header" id="site-header"></header>
+  <noscript><p>Für Navigation, Karten und Interaktionen benötigt diese Seite JavaScript.</p></noscript>
+
+  <main id="main">
+
+    <!-- 0. Einstiegsbereich -->
+    <section class="page-hero">
+      <div class="container" id="p-hero"></div>
+    </section>
+
+    <!-- 1. Ausgangslage -->
+    <section class="section" id="ausgangslage" aria-labelledby="h-ausgangslage">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Ausgangslage</span><h2 id="h-ausgangslage">Warum das Projekt nötig war</h2></div></div>
+        <div id="p-ausgangslage"></div>
+      </div>
+    </section>
+
+    <!-- 2. Ziele -->
+    <section class="section section--grey" id="ziele" aria-labelledby="h-ziele">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Ziele</span>
+          <h2 id="h-ziele">Was erreicht werden sollte</h2>
+          <p class="muted">Die Ziele nach Zieldimensionen, wie sie die Fallstudie nennt.</p>
+        </div>
+        <div id="p-ziele"></div>
+      </div>
+    </section>
+
+    <!-- 3. Bild -->
+    <section class="section section--tight" id="bild" aria-label="Projektfoto">
+      <div class="container" id="p-bild"></div>
+    </section>
+
+    <!-- 4. Steckbrief mit Kennzahlen -->
+    <section class="section section--grey" id="steckbrief" aria-labelledby="h-steckbrief">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Steckbrief</span><h2 id="h-steckbrief">Das Projekt in Zahlen</h2></div></div>
+        <div id="p-steckbrief"></div>
+      </div>
+    </section>
+
+    <!-- 7.2 Gotthard: Scroll-Animation „Durchschlag“ -->
+    <section class="section" id="durchschlag" aria-labelledby="h-durchschlag">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Interaktiv</span>
+            <h2 id="h-durchschlag">Der Durchschlag – beim Scrollen</h2>
+            <p>Scrollen Sie weiter: Zwei Tunnelbohrmaschinen arbeiten sich von Norden und Süden aufeinander zu. Rechts laufen die Meilensteine mit.</p>
+          </div>
+        </div>
+      </div>
+      <div class="container tunnel-scroll" id="tunnel-scroll">
+        <div class="tunnel-sticky">
+          <div class="tunnel-stage">
+            <div class="tunnel-year" aria-hidden="true"><span id="t-jahr">1998</span><small>Jahr</small></div>
+            <svg viewBox="0 0 1000 440" role="img" aria-labelledby="t-svg-titel t-svg-text">
+              <title id="t-svg-titel">Längsschnitt durch den Gotthard</title>
+              <desc id="t-svg-text">Schematischer Längsschnitt vom Nordportal Erstfeld bis zum Südportal Bodio mit den fünf Teilabschnitten Erstfeld, Amsteg, Sedrun, Faido und Bodio. Beim Scrollen bohren sich zwei Tunnelbohrmaschinen aufeinander zu; am Treffpunkt erscheint der Hauptdurchschlag vom 15.10.2010.</desc>
+              <defs>
+                <linearGradient id="g-himmel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7FAFE"/><stop offset="1" stop-color="#E2EBF7"/></linearGradient>
+                <linearGradient id="g-berg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A659E"/><stop offset=".45" stop-color="#1B406F"/><stop offset="1" stop-color="#0B1F3A"/></linearGradient>
+                <radialGradient id="g-burst"><stop offset="0" stop-color="#FFE9A8"/><stop offset=".45" stop-color="#F2A900" stop-opacity=".6"/><stop offset="1" stop-color="#F2A900" stop-opacity="0"/></radialGradient>
+                <pattern id="p-fels" width="46" height="22" patternUnits="userSpaceOnUse"><path d="M0 19 13 14l12 4 21-6" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern>
+              </defs>
+              <rect width="1000" height="440" fill="url(#g-himmel)"/>
+              <path id="t-berg" d="M0 330H70C100 305 120 262 155 228L205 160 238 192 290 118 330 158 378 86 418 136 462 98 515 58 556 118 598 86 648 146 700 104 752 166 800 136 848 204C880 240 905 290 930 330H1000V440H0Z" fill="url(#g-berg)"/>
+              <path d="M0 330H70C100 305 120 262 155 228L205 160 238 192 290 118 330 158 378 86 418 136 462 98 515 58 556 118 598 86 648 146 700 104 752 166 800 136 848 204C880 240 905 290 930 330H1000V440H0Z" fill="url(#p-fels)"/>
+              <path d="M503 72 515 58l13 18-8-3-6 7-6-6zM370 96l8-10 10 14-7-3-5 5zM592 94l6-8 9 13-7-3-4 4z" fill="#fff" opacity=".9"/>
+              <!-- geplante Trasse (gestrichelt): Oströhre oben, Weströhre unten -->
+              <line x1="70" y1="330" x2="930" y2="330" stroke="#9EC1F7" stroke-opacity=".6" stroke-width="2" stroke-dasharray="6 6"/>
+              <line x1="70" y1="346" x2="930" y2="346" stroke="#9EC1F7" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 6"/>
+              <!-- gebohrte Strecke -->
+              <rect id="t-bohr-n" x="70" y="324" width="0" height="12" rx="2" fill="#EAF2FD"/>
+              <rect id="t-bohr-s" x="930" y="324" width="0" height="12" rx="2" fill="#EAF2FD"/>
+              <rect id="t-west" x="70" y="342" width="0" height="8" rx="2" fill="#B9CBE5"/>
+              <text class="t-roehre" x="900" y="316" text-anchor="end">Oströhre</text>
+              <text class="t-roehre" x="900" y="368" text-anchor="end">Weströhre</text>
+              <!-- Teilabschnitte -->
+              <g class="t-abschnitte">
+                <text class="t-name" x="128.1" y="386" text-anchor="middle">Erstfeld</text>
+                <text class="t-km" x="128.1" y="404" text-anchor="middle">7,7 km</text>
+                <text class="t-name" x="271.4" y="386" text-anchor="middle">Amsteg</text>
+                <text class="t-km" x="271.4" y="404" text-anchor="middle">11,3 km</text>
+                <text class="t-name" x="421.5" y="386" text-anchor="middle">Sedrun</text>
+                <text class="t-km" x="421.5" y="404" text-anchor="middle">8,6 km</text>
+                <text class="t-name" x="587.5" y="386" text-anchor="middle">Faido</text>
+                <text class="t-km" x="587.5" y="404" text-anchor="middle">13,4 km</text>
+                <text class="t-name" x="809.3" y="386" text-anchor="middle">Bodio</text>
+                <text class="t-km" x="809.3" y="404" text-anchor="middle">16,0 km</text>
+                <line x1="186.2" y1="356" x2="186.2" y2="410" stroke="#9EC1F7" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="3 4"/>
+                <line x1="356.7" y1="356" x2="356.7" y2="410" stroke="#9EC1F7" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="3 4"/>
+                <line x1="486.4" y1="356" x2="486.4" y2="410" stroke="#9EC1F7" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="3 4"/>
+                <line x1="688.6" y1="356" x2="688.6" y2="410" stroke="#9EC1F7" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="3 4"/>
+              </g>
+              <!-- Portale -->
+              <text class="t-portal" x="70" y="430">Nordportal Erstfeld</text>
+              <text class="t-portal" x="930" y="430" text-anchor="end">Südportal Bodio</text>
+              <!-- Zug (ab Fahrplanbetrieb 2016) -->
+              <g id="t-zug" class="tunnel-train" opacity="0">
+                <rect x="0" y="325.5" width="40" height="9" rx="3" fill="#fff"/>
+                <rect x="42" y="325.5" width="16" height="9" rx="4.5" fill="#fff"/>
+                <path d="M5 328h6M15 328h6M25 328h6M46 328h6" stroke="#1F5FBF" stroke-width="2.4"/>
+              </g>
+              <!-- Tunnelbohrmaschine Nord (bohrt nach rechts) -->
+              <g id="t-tbm-n" transform="translate(70 0)">
+                <rect x="-66" y="322" width="54" height="16" rx="3" fill="#0B1F3A" stroke="#9EC1F7" stroke-width="1.5"/>
+                <rect x="-14" y="317" width="9" height="26" rx="2" fill="#F2A900"/>
+                <circle cx="0" cy="330" r="13" fill="#F2A900" stroke="#0B1F3A" stroke-width="2"/>
+                <path d="M0 318v24M-12 330h24" stroke="#0B1F3A" stroke-width="2"/>
+                <path d="M-8.5 321.5l17 17M8.5 321.5l-17 17" stroke="#0B1F3A" stroke-width="1.5"/>
+              </g>
+              <!-- Tunnelbohrmaschine Süd (bohrt nach links) -->
+              <g id="t-tbm-s" transform="translate(930 0)">
+                <rect x="12" y="322" width="54" height="16" rx="3" fill="#0B1F3A" stroke="#9EC1F7" stroke-width="1.5"/>
+                <rect x="5" y="317" width="9" height="26" rx="2" fill="#F2A900"/>
+                <circle cx="0" cy="330" r="13" fill="#F2A900" stroke="#0B1F3A" stroke-width="2"/>
+                <path d="M0 318v24M-12 330h24" stroke="#0B1F3A" stroke-width="2"/>
+                <path d="M-8.5 321.5l17 17M8.5 321.5l-17 17" stroke="#0B1F3A" stroke-width="1.5"/>
+              </g>
+              <!-- Hauptdurchschlag -->
+              <g id="t-burst" class="tunnel-burst">
+                <circle cx="522.6" cy="330" r="48" fill="url(#g-burst)"/>
+                <g transform="translate(522.6 262)">
+                  <rect x="-138" y="-26" width="276" height="46" rx="8" fill="#fff"/>
+                  <path d="M-9 20 0 31 9 20z" fill="#fff"/>
+                  <text class="t-burst-text" x="0" y="5" text-anchor="middle">Hauptdurchschlag 15.10.2010</text>
+                </g>
+              </g>
+            </svg>
+            <div class="tunnel-progress" aria-hidden="true"><span id="t-progress"></span></div>
+            <p class="tunnel-hint"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="3" width="10" height="16" rx="5"/><path d="M12 7v3M9 21l3 2 3-2"/></svg> Weiterscrollen, um den Bau ablaufen zu lassen.</p>
+          </div>
+          <ol class="tunnel-milestones" aria-label="Meilensteine">
+            <li data-p="0.05"><b>1998</b><span>Finanzierung gesichert</span></li>
+            <li data-p="0.12"><b>1999</b><span>Hauptvortrieb beginnt</span></li>
+            <li data-p="0.26"><b>2002</b><span>Erste Tunnelbohrmaschine</span></li>
+            <li data-p="0.72"><b>2010</b><span>Hauptdurchschlag Oströhre (15.10.)</span></li>
+            <li data-p="0.82"><b>2011</b><span>Durchschlag Weströhre (23.03.)</span></li>
+            <li data-p="0.94"><b>2016</b><span>Übergabe (01.06.) und Fahrplanbetrieb (11.12.)</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="container">
+        <p class="tunnel-caption">Schematische Darstellung, Höhen nicht maßstäblich. Tatsächlich wurde in fünf Teilabschnitten mit drei Zwischenangriffen gleichzeitig vorgetrieben; der Hauptdurchschlag in der Oströhre lag 30 km vom Nordportal entfernt.<sup class="ref"><a href="#quelle-12">[12]</a></sup> Längen der Teilabschnitte nach Quelle <a href="#quelle-10">[10]</a>.</p>
+      </div>
+    </section>
+
+    <!-- Video-Kachel (wird ausgeblendet, wenn in data.js kein Video eingetragen ist) -->
+    <section class="section section--grey" id="video" aria-labelledby="h-video">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Video</span><h2 id="h-video">Der Hauptdurchschlag am 15.10.2010</h2></div></div>
+        <div id="p-video"></div>
+        <!--
+          Einbettungscode für den Start über einen lokalen Webserver (z. B. „python -m http.server“).
+          app.js bettet das Video dort ohnehin per Klick ein; dieser Code ist die feste Alternative.
+          <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/woKLxa0NudA" title="Hauptdurchschlag Gotthard-Basistunnel 2010.10.15"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        -->
+      </div>
+    </section>
+
+    <!-- 5. Interaktiver Zeitstrahl -->
+    <section class="section" id="zeitstrahl" aria-labelledby="h-zeitstrahl">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Zeitstrahl</span>
+            <h2 id="h-zeitstrahl">Von der Finanzierung bis zum Fahrplanbetrieb</h2>
+            <p>Punkt anklicken oder mit der Maus überfahren: Datum und Beschreibung erscheinen darunter. Mit den Pfeilen gehen Sie Meilenstein für Meilenstein durch.</p>
+          </div>
+        </div>
+        <div id="p-zeitstrahl"></div>
+      </div>
+    </section>
+
+    <!-- 6. Eingesetzte Methoden -->
+    <section class="section section--grey" id="methoden" aria-labelledby="h-methoden">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Eingesetzte Methoden</span><h2 id="h-methoden">Was im Projekt eingesetzt wurde</h2><p id="p-methoden-anzahl"></p></div>
+          <a class="link-arrow" href="methodenwelt.html">Zur Methodenwelt <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid--3" id="p-methoden"></div>
+      </div>
+    </section>
+
+    <!-- 7. Soll-Ist-Vergleich -->
+    <section class="section" id="soll-ist" aria-labelledby="h-sollist">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Soll-Ist-Vergleich</span><h2 id="h-sollist">Was geplant war – und was erreicht wurde</h2></div></div>
+        <div id="p-sollist"></div>
+      </div>
+    </section>
+
+    <!-- 8. Erfolgsfaktoren -->
+    <section class="section section--grey" id="erfolgsfaktoren" aria-labelledby="h-erfolg">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Erfolgsfaktoren</span><h2 id="h-erfolg">Warum es funktioniert hat</h2></div></div>
+        <div id="p-erfolgsfaktoren"></div>
+      </div>
+    </section>
+
+    <!-- 9. Was Unternehmen daraus lernen -->
+    <section class="section" id="lernen" aria-labelledby="h-lernen">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Übertragbar</span><h2 id="h-lernen">Was Unternehmen daraus lernen</h2></div></div>
+        <div id="p-lernen"></div>
+      </div>
+    </section>
+
+    <!-- 10. Quellen -->
+    <section class="section section--grey" id="quellen" aria-labelledby="h-quellen">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Quellen</span><h2 id="h-quellen">Quellenverzeichnis</h2></div></div>
+        <div id="p-quellen"></div>
+      </div>
+    </section>
+
+    <!-- Weitere Projekte -->
+    <section class="section" id="weitere" aria-labelledby="h-weitere">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Weitere Projekte</span><h2 id="h-weitere">Mehr Erfolgsprojekte</h2></div>
+          <a class="link-arrow" href="erfolgsprojekte.html#vergleich">Zum Projektvergleich <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid--2" id="p-weitere"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: wird von app.js erzeugt -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Reihenfolge wichtig: erst die Inhalte, dann die Logik -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

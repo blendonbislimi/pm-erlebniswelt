@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>London 2012 Olympia-Bau – Erfolgsprojekt | PM-Erlebniswelt</title>
+  <meta name="description" content="London 2012: Olympiapark in sechs Jahren, Endkosten unter dem Budget von 2007 – mit Zeitstrahl, Methoden und Soll-Ist-Vergleich.">
+  <meta name="theme-color" content="#0B1F3A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230B1F3A'/%3E%3Cpath d='M4 17.5c2.3-4.6 5-.5 7.8-4.6s4.1-6.9 7.8-8.3' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='17.5' r='1.8' fill='white'/%3E%3Ccircle cx='19.6' cy='4.6' r='1.8' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-seite="projekt" data-projekt="london">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- Header: wird von app.js aus den Daten in data.js erzeugt -->
+  <header class="site-header" id="site-header"></header>
+  <noscript><p>Für Navigation, Karten und Interaktionen benötigt diese Seite JavaScript.</p></noscript>
+
+  <main id="main">
+
+    <!-- 0. Einstiegsbereich -->
+    <section class="page-hero">
+      <div class="container" id="p-hero"></div>
+    </section>
+
+    <!-- 1. Ausgangslage -->
+    <section class="section" id="ausgangslage" aria-labelledby="h-ausgangslage">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Ausgangslage</span><h2 id="h-ausgangslage">Warum das Projekt nötig war</h2></div></div>
+        <div id="p-ausgangslage"></div>
+      </div>
+    </section>
+
+    <!-- 2. Ziele -->
+    <section class="section section--grey" id="ziele" aria-labelledby="h-ziele">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Ziele</span>
+          <h2 id="h-ziele">Was erreicht werden sollte</h2>
+          <p class="muted">Die Ziele nach Zieldimensionen, wie sie die Fallstudie nennt.</p>
+        </div>
+        <div id="p-ziele"></div>
+      </div>
+    </section>
+
+    <!-- 3. Bild -->
+    <section class="section section--tight" id="bild" aria-label="Projektfoto">
+      <div class="container" id="p-bild"></div>
+    </section>
+
+    <!-- 4. Steckbrief mit Kennzahlen -->
+    <section class="section section--grey" id="steckbrief" aria-labelledby="h-steckbrief">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Steckbrief</span><h2 id="h-steckbrief">Das Projekt in Zahlen</h2></div></div>
+        <div id="p-steckbrief"></div>
+      </div>
+    </section>
+
+    <!-- 7.2 London 2012: Vorher-Nachher-Schieber -->
+    <section class="section" id="vorher-nachher" aria-labelledby="h-vn">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Interaktiv</span>
+            <h2 id="h-vn">Aus der Industriebrache wird ein Park</h2>
+            <p>Ziehen Sie den Trenner nach links oder rechts. Das Gelände in Stratford war mit Öl, Teer, Arsen und Blei belastet; zwei Millionen Tonnen Boden wurden gereinigt, 80 % davon wiederverwendet.<sup class="ref"><a href="#quelle-1">[1]</a></sup></p>
+          </div>
+        </div>
+        <div class="ba" id="ba-london" data-ba>
+          <div class="ba__layer ba__after"></div>
+          <div class="ba__layer ba__before"></div>
+          <span class="ba__label ba__label--before"></span>
+          <span class="ba__label ba__label--after"></span>
+          <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Trenner verschieben: links vorher, rechts nachher">
+          <div class="ba__handle"><span class="ba__knob"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 7 4 11l4 4M16 9l4 4-4 4M4 11h11M20 13H9"/></svg></span></div>
+        </div>
+        <p class="ba-caption" id="ba-london-nachweis"></p>
+      </div>
+    </section>
+
+    <!-- Video-Kachel (wird ausgeblendet, wenn in data.js kein Video eingetragen ist) -->
+    <section class="section section--grey" id="video" aria-labelledby="h-video">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Video</span><h2 id="h-video">Das Olympiastadion im Zeitraffer</h2></div></div>
+        <div id="p-video"></div>
+        <!--
+          Einbettungscode für den Start über einen lokalen Webserver (z. B. „python -m http.server“).
+          app.js bettet das Video dort ohnehin per Klick ein; dieser Code ist die feste Alternative.
+          <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ZyXX7YCwCEo" title="London 2012 Olympic Stadium"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        -->
+      </div>
+    </section>
+
+    <!-- 5. Interaktiver Zeitstrahl -->
+    <section class="section" id="zeitstrahl" aria-labelledby="h-zeitstrahl">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Zeitstrahl</span>
+            <h2 id="h-zeitstrahl">Von der Gründung der ODA bis zu ihrer Auflösung</h2>
+            <p>Punkt anklicken oder mit der Maus überfahren: Datum und Beschreibung erscheinen darunter. Mit den Pfeilen gehen Sie Meilenstein für Meilenstein durch.</p>
+          </div>
+        </div>
+        <div id="p-zeitstrahl"></div>
+      </div>
+    </section>
+
+    <!-- 6. Eingesetzte Methoden -->
+    <section class="section section--grey" id="methoden" aria-labelledby="h-methoden">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Eingesetzte Methoden</span><h2 id="h-methoden">Was im Projekt eingesetzt wurde</h2><p id="p-methoden-anzahl"></p></div>
+          <a class="link-arrow" href="methodenwelt.html">Zur Methodenwelt <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid--3" id="p-methoden"></div>
+      </div>
+    </section>
+
+    <!-- 7. Soll-Ist-Vergleich -->
+    <section class="section" id="soll-ist" aria-labelledby="h-sollist">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Soll-Ist-Vergleich</span><h2 id="h-sollist">Was geplant war – und was erreicht wurde</h2></div></div>
+        <div id="p-sollist"></div>
+      </div>
+    </section>
+
+    <!-- 8. Erfolgsfaktoren -->
+    <section class="section section--grey" id="erfolgsfaktoren" aria-labelledby="h-erfolg">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Erfolgsfaktoren</span><h2 id="h-erfolg">Warum es funktioniert hat</h2></div></div>
+        <div id="p-erfolgsfaktoren"></div>
+      </div>
+    </section>
+
+    <!-- 9. Was Unternehmen daraus lernen -->
+    <section class="section" id="lernen" aria-labelledby="h-lernen">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Übertragbar</span><h2 id="h-lernen">Was Unternehmen daraus lernen</h2></div></div>
+        <div id="p-lernen"></div>
+      </div>
+    </section>
+
+    <!-- 10. Quellen -->
+    <section class="section section--grey" id="quellen" aria-labelledby="h-quellen">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Quellen</span><h2 id="h-quellen">Quellenverzeichnis</h2></div></div>
+        <div id="p-quellen"></div>
+      </div>
+    </section>
+
+    <!-- Weitere Projekte -->
+    <section class="section" id="weitere" aria-labelledby="h-weitere">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Weitere Projekte</span><h2 id="h-weitere">Mehr Erfolgsprojekte</h2></div>
+          <a class="link-arrow" href="erfolgsprojekte.html#vergleich">Zum Projektvergleich <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid--2" id="p-weitere"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: wird von app.js erzeugt -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Reihenfolge wichtig: erst die Inhalte, dann die Logik -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

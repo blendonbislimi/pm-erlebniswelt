@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erfolgsprojekte | PM-Erlebniswelt</title>
+  <meta name="description" content="Fünf Projekte, die ihr Ziel erreicht haben – mit einheitlichem Steckbrief und Projektvergleich.">
+  <meta name="theme-color" content="#0B1F3A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230B1F3A'/%3E%3Cpath d='M4 17.5c2.3-4.6 5-.5 7.8-4.6s4.1-6.9 7.8-8.3' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='17.5' r='1.8' fill='white'/%3E%3Ccircle cx='19.6' cy='4.6' r='1.8' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-seite="erfolgsprojekte">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- Header: wird von app.js aus den Daten in data.js erzeugt -->
+  <header class="site-header" id="site-header"></header>
+  <noscript><p>Für Navigation, Karten und Interaktionen benötigt diese Seite JavaScript.</p></noscript>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Erfolgsprojekte</span>
+        <h1>Fünf Projekte, die ihr Ziel erreicht haben</h1>
+        <p class="lead">Alle Projekte folgen demselben Steckbrief: Ausgangslage, Ziele, Zahlen, Zeitstrahl, eingesetzte Methoden, Soll-Ist-Vergleich und was Unternehmen daraus lernen können.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-alle">
+      <div class="container">
+        <h2 class="sr-only" id="h-alle">Alle Projekte</h2>
+        <div class="section-head">
+          <div class="chip-row" id="branchen-filter" role="group" aria-label="Nach Branche filtern"></div>
+          <span class="muted" id="branchen-anzahl" aria-live="polite"></span>
+        </div>
+        <div class="grid grid--3" id="projekt-raster"></div>
+      </div>
+    </section>
+
+    <section class="section section--grey" id="vergleich" aria-labelledby="h-vergleich">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Projektvergleich</span>
+            <h2 id="h-vergleich">Alle fünf Projekte im Vergleich</h2>
+            <p>Gleiche Kriterien, nebeneinander. Ist ein Vorgehen eine Einordnung und keine Aussage der Beteiligten, steht das dabei.</p>
+          </div>
+        </div>
+        <p class="scroll-hint">Tabelle seitlich wischen, um alle Projekte zu sehen.</p>
+        <div class="table-wrap" id="vergleich-tabelle"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: wird von app.js erzeugt -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Reihenfolge wichtig: erst die Inhalte, dann die Logik -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

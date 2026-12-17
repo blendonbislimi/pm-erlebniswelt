@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methodenwelt | PM-Erlebniswelt</title>
+  <meta name="description" content="17 Methoden, Arbeitsweisen und Tools aus fünf Erfolgsprojekten – mit Methodenfinder, Filtern und Querverweisen.">
+  <meta name="theme-color" content="#0B1F3A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230B1F3A'/%3E%3Cpath d='M4 17.5c2.3-4.6 5-.5 7.8-4.6s4.1-6.9 7.8-8.3' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='17.5' r='1.8' fill='white'/%3E%3Ccircle cx='19.6' cy='4.6' r='1.8' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-seite="methodenwelt">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- Header: wird von app.js aus den Daten in data.js erzeugt -->
+  <header class="site-header" id="site-header"></header>
+  <noscript><p>Für Navigation, Karten und Interaktionen benötigt diese Seite JavaScript.</p></noscript>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Methodenwelt</span>
+        <h1>Methoden, Arbeitsweisen und Tools aus der Praxis</h1>
+        <p class="lead">17 Methoden aus fünf erfolgreichen Projekten: wofür sie gut sind, wo sie eingesetzt wurden und wo ihre Grenzen liegen.</p>
+      </div>
+    </section>
+
+    <!-- Methodenfinder -->
+    <section class="section section--grey" id="finder" aria-labelledby="h-finder">
+      <div class="container">
+        <div class="section-head" style="justify-content:center;text-align:center">
+          <div>
+            <span class="eyebrow">Methodenfinder</span>
+            <h2 id="h-finder">Welche Methode passt zu Ihrem Projekt?</h2>
+            <p style="margin-left:auto;margin-right:auto">Fünf Fragen, eine Empfehlung: Vorgehen, passende Methoden und ein Referenzprojekt.</p>
+          </div>
+        </div>
+        <div class="finder" id="finder-box" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Filterleiste und Methodenabschnitte (aus data.js erzeugt) -->
+    <section id="methoden" aria-labelledby="h-methodenliste">
+      <h2 class="sr-only" id="h-methodenliste">Alle Methoden</h2>
+      <div class="filterbar" id="filterbar"></div>
+      <div class="container methods-list" id="methoden-liste"></div>
+    </section>
+  </main>
+
+  <!-- Footer: wird von app.js erzeugt -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Reihenfolge wichtig: erst die Inhalte, dann die Logik -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
